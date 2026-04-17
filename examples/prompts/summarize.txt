@@ -1,0 +1,2 @@
+Give a concise explanation of {topic} for {audience}.
+Focus on practical details, tradeoffs, and deployment concerns.
